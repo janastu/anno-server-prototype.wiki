@@ -7,8 +7,8 @@ This is an API for annotations in accordance with the Web Annotation Specificati
 ### Web Annotation
 
 the following were released on May 31 2016, there may be changes. Several non-normative parts. But, reflects lots of hard work going on for a long time. So, worth pursuing. Such is life on the leading edge :)
-- [Web Annotaiton Protocol (latest version)](http://www.w3.org/TR/2016/WD-annotation-protocol-20160331/) --- 
-- [Web Annotation Data Model](http://www.w3.org/TR/2016/WD-annotation-model-20160331/) -- 
+- [Web Annotaiton Protocol (latest version)](http://www.w3.org/TR/2016/WD-annotation-protocol-20160331/)  
+- [Web Annotation Data Model](http://www.w3.org/TR/2016/WD-annotation-model-20160331/) 
 - [Web Annotation Vocabularly](https://www.w3.org/TR/2016/WD-annotation-vocab-20160331/)
 
 ### Linked Data Platorm (LDP)
