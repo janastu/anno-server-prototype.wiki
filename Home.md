@@ -17,3 +17,5 @@ LDP is pretty stable with existing implementations. We should find some decent P
 - [LDP Primer](https://www.w3.org/TR/ldp-primer/)
 
 ## Related Work
+
+All kinds of implementations of annotations, LDP, annotation containers.... 
