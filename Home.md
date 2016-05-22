@@ -27,6 +27,8 @@ LDP is pretty stable with existing implementations. We should find some decent P
 [raikas-annos3-3](https://jants.cloudant.com/dashboard.html#/database/annos/raikas-annos3-3)
 [raikas-annos3-4](https://jants.cloudant.com/dashboard.html#/database/annos/raikas-annos3-4)
 
+**Note** Must be logged in to DB to see them.
+
 ## Related Work
 
 All kinds of implementations of annotations, LDP, annotation containers.... 
