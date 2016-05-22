@@ -18,8 +18,8 @@ LDP is pretty stable with existing implementations. We should find some decent P
 
 ## Our own examples for annotaitons
 
-* [http://mitan.in/bcp/raika/](Raika BCP)
-* Annotations on Cloudant:
+* [http://mitan.in/bcp/raika/](Raika BCP) annotations:
+
 [raika-annos1](https://jants.cloudant.com/dashboard.html#/database/annos/raika-annos1)
 [raikaannos2-1](https://jants.cloudant.com/dashboard.html#/database/annos/raikaannos2-1)
 [raikas-annos3-1](https://jants.cloudant.com/dashboard.html#/database/annos/raikas-annos3-1)
