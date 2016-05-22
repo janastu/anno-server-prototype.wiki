@@ -16,9 +16,9 @@ the following were released on May 31 2016, there may be changes. Several non-no
 LDP is pretty stable with existing implementations. We should find some decent Python implementation. Relevant spec:
 - [LDP Primer](https://www.w3.org/TR/ldp-primer/)
 
-## Our own examples for annotaitons
+## Example Annotations
 
-* [http://mitan.in/bcp/raika/](Raika BCP) annotations:
+* [http://mitan.in/bcp/raika/](Raika BCP) annotations (The following were manually created by Dinesh and Emrah)
 
 [raika-annos1](https://jants.cloudant.com/dashboard.html#/database/annos/raika-annos1)
 [raikaannos2-1](https://jants.cloudant.com/dashboard.html#/database/annos/raikaannos2-1)
